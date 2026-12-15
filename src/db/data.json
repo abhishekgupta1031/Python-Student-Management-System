@@ -1,0 +1,10 @@
+{
+    "1": {
+        "name": "ram",
+        "class": "5th",
+        "maths_marks": 55.0,
+        "science_marks": 65.0,
+        "computer_marks": 75.0,
+        "percentage": 65.0
+    }
+}
