@@ -1,10 +1,1 @@
-{
-    "1": {
-        "name": "ram",
-        "class": "5th",
-        "maths_marks": 55.0,
-        "science_marks": 65.0,
-        "computer_marks": 75.0,
-        "percentage": 65.0
-    }
-}
+{"1": {"name": "Abhi", "class": "12th", "maths_marks": 90.0, "science_marks": 50.0, "computer_marks": 98.0, "percentage": 79.33333333333333}}

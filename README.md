@@ -62,3 +62,8 @@ This project helped me practice Python functions, file handling, JSON operations
 ## Author
 
 Abhishek Gupta
+
+
+
+# get_all_students.py file add
+#
